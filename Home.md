@@ -117,12 +117,24 @@ Unfortunately, some websites are blocking Python requests, probably to avoid scr
 
 # Links that helped:
 https://medium.com/@andrewmarmon/fine-tuned-named-entity-recognition-with-hugging-face-bert-d51d4cb3d7b5
+
+
 https://towardsdatascience.com/bert-explained-state-of-the-art-language-model-for-nlp-f8b21a9b6270
+
+
 https://arxiv.org/abs/1706.03762
+
+
 https://arxiv.org/abs/1810.04805
+
+
 https://www.youtube.com/watch?v=xI0HHN5XKDo&ab_channel=CodeEmporium
+
+
 https://stackoverflow.com/questions/51079373/automatically-save-tensorboard-like-plot-of-loss-to-image-file
-+ Other stackoverflow questions that I can't find, and ChatGPT + Bard
+
+
++ Others + ChatGPT + Bard
 
 
 
