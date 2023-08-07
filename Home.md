@@ -92,7 +92,7 @@ Trying different learning rates I came across this:
 
 ![image5](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/5plot.png)
 _Purple_ without synthetic data, _yellow_ with synthetic data.
-That's more like it. Seems like going back to 2e-5 learning rate improved both the model with synthetic data and the one without (considering we only shuffled train data). Either way, an interesting observation is that not shuffling decreases the f1 for both (from ~0.75, with all data shuffled, to ~0.50 without).
+That's more like it. Seems like going back to 2e-5 learning rate improved both the model with synthetic data and the one without (considering we only shuffled train data). Either way, an interesting observation is that not shuffling decreases the f1 for both models (from ~0.75, with all data shuffled, to ~0.50 without).
 
 
 A final review:
