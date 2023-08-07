@@ -47,7 +47,7 @@ By making some observations on the data, a pattern is quite visible, product nam
 The first file with train data is created by combining a list of product names with a name and a material/price. There is also some randomness involved in the process. I avoided creating too much synthetic data so that the model doesn't become too biased.
 
 
-The distribution looks like this after adding 1000 created data:
+The distribution looks like this after adding 1000 created products:
 
 ![data_dist_after](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/ndDistr.png)
 
