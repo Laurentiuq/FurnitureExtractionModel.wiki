@@ -52,7 +52,7 @@ The distribution looks like this after adding 1000 created data:
 
 As a detail, if some **PRODUCT** text contained material or color, if they were at the end or the beginning of the text I chose to label them as **OTHER**, but if they were in the interior of the text I let them as PRODUCT. I did this because I thought that it would give the model some more context as most of the products were followed by color or material, but the ones that were in the interior of the sentence seemed more like being part of the name.
 
-Also, the data extracted came in different formats, so I created [Transform and Find Type](Scripts/transformToFormat.py) to solve the problem.
+Also, the data extracted came in different formats, so I created [Transform and Find Type](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/Scripts/transformToFormat.py) to solve the problem.
 
 <a id="model"></a>
 
