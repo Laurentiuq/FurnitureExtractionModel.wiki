@@ -105,8 +105,10 @@ For the extracted data from the remaining links: [Extracted Data](https://github
 
 <a id="web-app"></a>
 I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. The app uses React for front-end and Flask for back-end.
-https://www.habitat.co.uk/browse/furniture/beds/c:809198/?tag=shop-by-room:bedroom:topbox1:beds
+![web-app-img](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/webApp.png)
 Unfortunately, some websites are blocking Python requests, probably to avoid scrapers.
+
+
 <a id="mistakes"></a>
 ## Mistakes
 
