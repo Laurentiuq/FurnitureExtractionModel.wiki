@@ -1,6 +1,6 @@
 # Furniture Stores Extraction
 
-Purpose: Create a model that is able to extract products from Furniture Stores.
+Objective: Create a model that is able to extract products from Furniture Stores as described by [Veridion](https://soleadify.notion.site/Deeptech-Engineer-Veridion-9c32c5f49b11488b824384adbb94ac3a).
 
  <img src="https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/favicon.png" alt="Ceva ceva" width="300" height="300">
 
@@ -29,8 +29,8 @@ Then I removed all the white spaces that are not inside the text, and the consec
 ### Data annotation
 For **data annotation** I used [Doccano](https://github.com/doccano/doccano). As a review I think is a quite good tool considering is free and open source.
 
-The choice was to use the main label '**PRODUCT**' alongside the label '**OTHER**' to make it easier for the model to recognize the entities more effectively. In this step the only used label was '**PRODUCT**', as it was the minority class.
-Doccano gives as output a .jsonl file that between other contains the text and the labels by giving the index of the first and last character of each label.
+The choice was to use the main label '**PRODUCT**' alongside the label '**OTHER**' to make it easier for the model to recognize the entities more effectively. In this step the purpose was to use mainly '**PRODUCT**', as it was the minority class.
+Doccano gives as output a .jsonl file that contains the text and the labels by giving the index of the first and last character of each label.
 
 ```JSON
 {"id": 38328, "text": "Canadian Modern Lounge Chairs - 1519", "label": [[0, 29, "PRODUCT"], [29, 36, "OTHER"]], "Comments": []}
