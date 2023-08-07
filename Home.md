@@ -65,7 +65,7 @@ The model I chose was BERT-Uncased for various reasons, to name a few:
 
 [Attention Is All You Need](https://arxiv.org/abs/1706.03762) and [this paper](https://arxiv.org/abs/1810.04805) helped me to better understand how BERT works.
 
-We'll take a look at the model by analyzing some graphs.📈
+We'll take a look at the model by analyzing some plots.📈
 
 Considering the binary task and the unbalanced data, we'll be monitoring f1 score.
 ![2e-4 vs. 2e-52](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/1plot.png)
