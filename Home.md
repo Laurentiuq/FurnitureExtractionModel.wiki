@@ -99,7 +99,7 @@ weight_decay=0.01
 ![image7](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/7plot.png)
 ![image8](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/8plot.png)
 
-<a id="data-cleaning-annotation"></a>
+<a id="extracted"></a>
 ### Extracted data
 For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
