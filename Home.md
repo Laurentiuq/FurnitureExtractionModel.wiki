@@ -42,7 +42,7 @@ A first observation that can be made is that there are not so many tokens with P
 ![Data_dist](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/firstDist.png)
 
 
-The labeled data consists of first the first 50 links, split in 10 files each containing data from approximately 4-5 websites. The first file is a special case.
+The labeled data consists of the first 50 links, split in 10 files each containing data from approximately 4-5 websites. The first file is a special case.
 By making some observations on the data, a pattern is quite visible, product names follow:  _SOME PERSONAL PRONOUN_ - **FURNITURE PRODUCT** - _COLOR/MATERIAL/PRICE_. Also I found this [article](https://www.apartmenttherapy.com/emma-billy-and-144058) confirming the observation and adding some other interesting insides.
 The first file with train data is created by combining a list of product names with a name and a material/price. There is also some randomness involved in the process. I avoided creating too much synthetic data so that the model doesn't become too biased.
 
