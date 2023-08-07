@@ -115,6 +115,7 @@ docker run -p 5000:5000 -e PORT=5000 omideer/furniture_extraction
 ```
 http://localhost:5000/
 ```
+(it takes about ~30s to start)
 ![web-app-img](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/webApp.png)
 Unfortunately, some websites are blocking Python requests, probably to avoid scrapers.
 
