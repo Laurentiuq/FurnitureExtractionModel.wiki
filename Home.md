@@ -117,7 +117,7 @@ weight_decay=0.01
 For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
 <a id="web-app"></a>
-I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. For the charts I used [React Google Charts[ (https://www.react-google-charts.com/). The app uses React for front-end and Flask for back-end. The docker image is uploaded on docker hub. Use:
+I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. For the charts I used [React Google Charts](https://www.react-google-charts.com/). The app uses React for front-end and Flask for back-end. The docker image is uploaded on docker hub. Use:
 ```
 docker pull omideer/furniture-extraction
 ```
@@ -129,7 +129,11 @@ docker run -p 5000:5000 -e PORT=5000 omideer/furniture_extraction
 http://localhost:5000/
 ```
 (it takes about ~30s to start)
+
+
 The code available in this [repo](https://github.com/Laurentiuq/FurnitureExtractionApp).
+
+
 ![web-app-img](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/webApp.png)
 Unfortunately, some websites are blocking Python requests, probably to avoid scrapers.
 
@@ -137,13 +141,14 @@ Unfortunately, some websites are blocking Python requests, probably to avoid scr
 <a id="mistakes"></a>
 ## Mistakes
 
-1. The first mistake is that is that I didn't saved the website link in some form with the data parsed from it so that I may know from where it came. (Even though I parsed them in order and the file name helps _text_content_1_,  so that I can associate the order from the working links file with the number in the file name, but in order to avoid any discrepancy and favor scalability it would've been better to save the link with the data).
+1. The first mistake is that I didn't saved the website link in some form with the data parsed from it, so that I may know from which link it came. (Even though I parsed them in order and the file name helps _text_content_1_,  so that I can associate the order from the working links file with the number in the file name, but in order to avoid any discrepancy and favor scalability it would've been better to save the link with the data).
 2. In the first instance I tried to annotate data with both labels (OTHER and PRODUCT) which cost me some time.
-3. I started training the model without fully understanding how it works, I could've also save some time from not trying things that were obviously going to improve the metrics.
+3. I started training the model without fully understanding how it works, I could've also save some time from not trying things that were obviously NOT going to improve the metrics.
 
 ## What I would've done different:
 * Fine-tune more the synthetic data creation and focus less on manual annotation.
 * Use more than one line of text from the page, so that it has more context (maybe also keeping the html tags).
+* Use more than two labels, as observed before, color, price, material and others, are directly linked with furniture products. I think using more labels would improve the context by having a broader knowledge graph.
 * Experimenting with different models.
 
 # Links that helped:
