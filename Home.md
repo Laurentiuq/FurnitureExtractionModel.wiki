@@ -133,7 +133,7 @@ http://localhost:5000/
 (it takes about ~30s to start)
 
 
-The code available in this [repo](https://github.com/Laurentiuq/FurnitureExtractionApp).
+The code is available in this [repo](https://github.com/Laurentiuq/FurnitureExtractionApp).
 
 
 ![web-app-img](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/webApp.png)
