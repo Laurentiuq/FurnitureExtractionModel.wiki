@@ -8,7 +8,7 @@ Purpose: Create a model that is able to extract products from Furniture Stores.
 * * [Data cleaning](#data-cleaning)
 * * [Data annotation](#data-annotation)
 * [About the model](#model)
-* [Extracted data)(#extracted)
+* [Extracted data](#extracted)
 * [Web app](#web-app)
 * [Mistakes](#mistakes)
 
