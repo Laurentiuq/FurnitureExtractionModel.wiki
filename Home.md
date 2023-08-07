@@ -104,7 +104,16 @@ weight_decay=0.01
 For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
 <a id="web-app"></a>
-I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. The app uses React for front-end and Flask for back-end.
+I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. The app uses React for front-end and Flask for back-end. The docker image is uploaded on docker hub. Use:
+```
+docker pull omideer/furniture-extraction
+```
+To open it:
+```
+docker run -p 5000:5000 -e PORT=5000 omideer/furniture_extraction
+```
+```http://localhost:5000/
+```
 ![web-app-img](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/webApp.png)
 Unfortunately, some websites are blocking Python requests, probably to avoid scrapers.
 
