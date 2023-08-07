@@ -2,7 +2,7 @@
 
 Purpose: Create a model that is able to extract products from Furniture Stores.
 
- <img src="https://github.com/Laurentiuq/FurnitureStoresExtraction/blob/master/images/favicon480.png" alt="Ceva ceva" width="300" height="300">
+ <img src="https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/favicon.png" alt="Ceva ceva" width="300" height="300">
 
 * [Data collection and annotation](#data-cleaning-annotation)
 * * [Data cleaning](#data-cleaning)
