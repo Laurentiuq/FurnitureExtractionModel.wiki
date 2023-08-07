@@ -35,7 +35,7 @@ Doccano gives as output a .jsonl file that contains the text and the labels by g
 ```JSON
 {"id": 38328, "text": "Canadian Modern Lounge Chairs - 1519", "label": [[0, 29, "PRODUCT"], [29, 36, "OTHER"]], "Comments": []}
 ```
- In order to label the rest with 'OTHER' I create a python script that modifies the output from Doccano, and adds to all the unlabeled data the label 'OTHER'. For intercalated labels I did it manually.
+ In order to label the rest with 'OTHER' I create a python script that modifies the output from Doccano, and adds to all the unlabeled data the label 'OTHER'. For intercalated labels I did it in Doccano.
 
 A first observation that can be made is that there are not so many tokens with PRODUCT tag:
 
