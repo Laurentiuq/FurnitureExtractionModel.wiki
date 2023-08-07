@@ -37,7 +37,7 @@ Doccano gives as output a .jsonl file that between other contains the text and t
 
 A first observation that can be made is that there are not so many tokens with PRODUCT tag:
 
-![Data_dist](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/a6118f58-26ee-457c-b7cb-3143e3dc5bce)
+![Data_dist](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/firstDist.png)
 
 
 The labeled data consists of first the first 50 links, split in 10 files each containing data from approximately 4-5 websites. The first file is a special case.
@@ -47,7 +47,7 @@ The first file with train data is created by combining a list of product names w
 
 The distribution looks like this after adding 1000 created data:
 
-![data_dist_after](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/bb18fad9-8abc-4ba5-9d57-d8ed285cf950)
+![data_dist_after](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/ndDistr.png)
 
 
 As a detail, if some **PRODUCT** text contained material or color, if they were at the end or the beginning of the text I chose to label them as **OTHER**, but if they were in the interior of the text I let them as PRODUCT. I did this because I thought that it would give the model some more context as most of the products were followed by color or material, but the ones that were in the interior of the sentence seemed more like being part of the name.
@@ -68,21 +68,21 @@ The model I chose was BERT-Uncased for various reasons, to name a few:
 We'll take a look at the model by analyzing some graphs.📈
 
 Considering the binary task and the unbalanced data, we'll be monitoring f1 score.
-![2e-4 vs. 2e-5](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/5e4ebe97-666b-451f-a565-1c6d88bb923e)
+![2e-4 vs. 2e-52](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/1plot.png)
 With _blue_ learning rate: **2e-4**, with _gray_: **2e-5**.
 There was a slight improvement for 2e-4 learning rate, on the dataset without generated data.
-![ev_edited](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/01414328-a096-444a-a731-7d26534b94a3)
+![ev_edited](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/2plotBoth.png)
 
 
 Now, let's take a look on how the model behaves with the new data.
-![image](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/394212f8-5e55-4603-8b0e-9ad7c21b8187)
+![image3](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/3plot.png)
 Purple is for the model with new data, blue for the model with initial dataset(lr=2e-4 for both). **Too good to be true? Probably**.🙃
 In order to have a better look at the metrics, we'll compare the model performance on _real world data_, for this I used the new generated data only for training and not for validation. In order to achieve this I turned off shuffle and shuffled only train data which also affects the initial model, so we'll compare both with only train dataset shuffled.
-![image](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/aae14194-0aa0-443e-af21-f282a02fb5d6)
+![image4](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/4plot.png)
 We have with _red_, the model with generated data, and with _blue_, the one without(both with lr: 2e-4). Still looks like the generated data adds some improvement.🙃
-![image](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/0d166638-52c3-4ab8-b8a1-fa80e99f609a)
+![image5](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/5plot.png)
 That's more like it. Seems like going back to 2e-5 learning rate improved both the model with synthetic data and the one without (considering we only shuffled train data).
-![ev_edited](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/22fed11a-3c48-4062-9269-7bd0da1f8dc9)
+![ev_edited6](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/6plot.png)
 Now that we have an overview about how the synthetic data affects our model we can continue training it. The final model achieved a max f1 score of 0.944 with the synthetic data used for validation and shuffle set to True for all the dataset.
 
 
@@ -94,8 +94,8 @@ per_device_eval_batch_size=16,
 num_train_epochs=7,
 weight_decay=0.01
 ```
-![image](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/d8e5c9b4-653a-410b-96d6-fca8807e5372)
-![image](https://github.com/Laurentiuq/FurnitureStoresExtraction/assets/99676849/e1d1cd61-4263-4486-9779-f7f8f7f789dc)
+![image7](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/7plot.png)
+![image8](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/8plot.png)
 
 
 
