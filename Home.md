@@ -1,5 +1,7 @@
 # Furniture Stores Extraction
 [Go to code](https://github.com/Laurentiuq/FurnitureExtractionModel)
+
+
 Objective: Create a model that is able to extract products from Furniture Stores as described by [Veridion](https://soleadify.notion.site/Deeptech-Engineer-Veridion-9c32c5f49b11488b824384adbb94ac3a).
 
  <img src="https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/favicon.png" alt="Logo" width="300" height="300">
