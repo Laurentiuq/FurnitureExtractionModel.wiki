@@ -2,7 +2,7 @@
 
 Objective: Create a model that is able to extract products from Furniture Stores as described by [Veridion](https://soleadify.notion.site/Deeptech-Engineer-Veridion-9c32c5f49b11488b824384adbb94ac3a).
 
- <img src="https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/favicon.png" alt="Ceva ceva" width="300" height="300">
+ <img src="https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/favicon.png" alt="Logo" width="300" height="300">
 
 * [Data collection and annotation](#data-cleaning-annotation)
 * * [Data cleaning](#data-cleaning)
