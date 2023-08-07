@@ -97,7 +97,7 @@ weight_decay=0.01
 ![image7](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/7plot.png)
 ![image8](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/8plot.png)
 
-
+For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
 <a id="web-app"></a>
 I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. The app uses React for front-end and Flask for back-end.
