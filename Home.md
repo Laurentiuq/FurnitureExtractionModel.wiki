@@ -117,7 +117,9 @@ weight_decay=0.01
 For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
 <a id="web-app"></a>
-I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. For the charts I used [React Google Charts](https://www.react-google-charts.com/). The app uses React for front-end and Flask for back-end. The docker image is uploaded on docker hub. Use:
+I also created a web app that shows a pie chart with the number of most common objects in the previous processed data. It also can take a link and give a list with the furniture products found on that website alongside with a pie chart. For the charts I used [React Google Charts](https://www.react-google-charts.com/). The app uses React for front-end and Flask for back-end. The docker image is uploaded on docker hub.
+
+
 ```
 docker pull omideer/furniture-extraction
 ```
@@ -148,7 +150,7 @@ Unfortunately, some websites are blocking Python requests, probably to avoid scr
 ## What I would've done different:
 * Fine-tune more the synthetic data creation and focus less on manual annotation.
 * Use more than one line of text from the page, so that it has more context (maybe also keeping the html tags).
-* Use more than two labels, as observed before, color, price, material and others, are directly linked with furniture products. I think using more labels would improve the context by having a broader knowledge graph.
+* Use more than two labels, as observed before, color, price, material and others are directly linked with furniture products. I think using more labels would improve the context by having a broader knowledge graph.
 * Experimenting with different models.
 
 # Links that helped:
