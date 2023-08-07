@@ -84,7 +84,7 @@ In order to have a better look at the metrics, we'll compare the model performan
 We have with _red_, the model with generated data, and with _blue_, the one without(both with lr: 2e-4). Still looks like the generated data adds some improvement.🙃
 ![image5](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/5plot.png)
 That's more like it. Seems like going back to 2e-5 learning rate improved both the model with synthetic data and the one without (considering we only shuffled train data).
-![ev_edited6](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/6plot.png)
+
 Now that we have an overview about how the synthetic data affects our model we can continue training it. The final model achieved a max f1 score of 0.944 with the synthetic data used for validation and shuffle set to True for all the dataset.
 
 
