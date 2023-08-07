@@ -98,7 +98,7 @@ That's more like it. Seems like going back to 2e-5 learning rate improved both t
 A final review:
 ![2plotBoth](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/2plotBoth.png)
 
-Now that we have an overview about how the synthetic data affects our model we can continue training it. The final model achieved a max f1 score of 0.944 with the synthetic data used for validation and shuffle set to True for all the dataset.
+Now that we have an overview about how the synthetic data affects our model we can continue training it. The final model achieved a max f1 score of 0.944 with the synthetic data used for validation also and shuffle set to True for all the dataset.
 
 
 Used parameters:
