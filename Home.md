@@ -8,8 +8,10 @@ Purpose: Create a model that is able to extract products from Furniture Stores.
 * * [Data cleaning](#data-cleaning)
 * * [Data annotation](#data-annotation)
 * [About the model](#model)
+* [Extracted data)(#extracted)
 * [Web app](#web-app)
 * [Mistakes](#mistakes)
+
 
 
 <a id="data-cleaning-annotation"></a>
@@ -97,6 +99,8 @@ weight_decay=0.01
 ![image7](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/7plot.png)
 ![image8](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/8plot.png)
 
+<a id="data-cleaning-annotation"></a>
+### Extracted data
 For the extracted data from the remaining links: [Extracted Data](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/extractedData.csv)
 
 <a id="web-app"></a>
