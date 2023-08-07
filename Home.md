@@ -85,7 +85,7 @@ In the above plot _purple_ is for the model with new data, _blue_ for the model 
 In order to have a better look at the metrics, we'll compare the model performance on _real world data_, for this I used the new generated data only for training and not for validation. In order to achieve this I turned off shuffle and shuffled only train data which also affects the initial model, so we'll compare both with only train dataset shuffled.
 
 ![image4](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/4plot.png)
-We have with _red_, the model with generated data, and with _blue_, the one without(both with lr: 2e-4). Still looks like the generated data adds some good amount of improvement.🙃
+We have with _blue_, the model with generated data, and with _red_, the one without(both with lr: 2e-4). Still looks like the generated data adds some good amount of improvement.🙃
 
 
 Trying different learning rates I came across this:
