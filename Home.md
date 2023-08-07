@@ -70,24 +70,30 @@ The model I chose was BERT-Uncased for various reasons, to name a few:
 We'll take a look at the model by analyzing some plots.📈
 Considering the binary task and the unbalanced data, we'll be monitoring f1 score.
 
+
 ![2e-4 vs. 2e-52](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/1plot.png)
 With _blue_ learning rate: **2e-4**, with _gray_: **2e-5**.
 There was a slightly improvement for 2e-4 learning rate, on the dataset without generated data.
 
 
-Now, let's take a look on how the model behaves with the new data:
 
+Now, let's take a look on how the model behaves with the new data:
 ![image3](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/3plot.png)
 In the above plot _purple_ is for the model with new data, _blue_ for the model with initial dataset(lr=2e-4 for both). **Too good to be true? Probably**.🙃
 
 
 In order to have a better look at the metrics, we'll compare the model performance on _real world data_, for this I used the new generated data only for training and not for validation. In order to achieve this I turned off shuffle and shuffled only train data which also affects the initial model, so we'll compare both with only train dataset shuffled.
+
 ![image4](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/4plot.png)
 We have with _red_, the model with generated data, and with _blue_, the one without(both with lr: 2e-4). Still looks like the generated data adds some good amount of improvement.🙃
+
+
+Trying different learning rates I came across this:
 
 ![image5](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/5plot.png)
 _Purple_ without synthetic data, _yellow_ with synthetic data.
 That's more like it. Seems like going back to 2e-5 learning rate improved both the model with synthetic data and the one without (considering we only shuffled train data).
+
 
 A final review:
 ![2plotBoth](https://github.com/Laurentiuq/FurnitureExtractionModel/blob/master/wImages/2plotBoth.png)
